@@ -1,0 +1,3 @@
+company,field,value,note
+PROVA INC,city_state_zip,"Beverly, MA 01915","Guide prints the ZIP as 1915 (leading zero dropped). Approved by owner 2026-12-09."
+Ampak,email,,"Guide email does not match the contact's surname (likely typo). Left out on owner's instruction 2026-12-09."
